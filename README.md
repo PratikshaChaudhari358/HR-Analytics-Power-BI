@@ -29,16 +29,16 @@ Attrition Rate % = DIVIDE([Attrition Count], [Total Employees]
 
 Active Employees = [Total Employees] - [Attrition Count]
 
-<img width="1541" height="861" alt="Screenshot 2026-12-06 163545" src="https://github.com/user-attachments/assets/6ca9068b-2709-4b77-9aba-0631385887fd" />
+ "https://github.com/user-attachments/assets/6ca9068b-2709-4b77-9aba-0631385887fd" 
 
 
-<img width="1532" height="858" alt="Screenshot 2026-12-06 163606" src="https://github.com/user-attachments/assets/89c7c0fa-a9db-43f7-87b6-f01333690d6a" />
+ "https://github.com/user-attachments/assets/89c7c0fa-a9db-43f7-87b6-f01333690d6a" 
 
 
-<img width="1532" height="856" alt="Screenshot 2026-12-06 163626" src="https://github.com/user-attachments/assets/1ce36770-af02-4739-a8ae-eeb9bd2ba57c" />
+ "https://github.com/user-attachments/assets/1ce36770-af02-4739-a8ae-eeb9bd2ba57c" 
 
 
-<img width="1536" height="852" alt="Screenshot 2026-12-06 163646" src="https://github.com/user-attachments/assets/fd0bced8-4c80-402a-95cc-28fe73082663" />
+ "https://github.com/user-attachments/assets/fd0bced8-4c80-402a-95cc-28fe73082663" 
 
 
 📊 Dashboard Preview :-
